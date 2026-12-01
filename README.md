@@ -34,6 +34,15 @@ Aplicar conocimientos de electrónica, control y programación en un prototipo d
 ## Requerimentos
 - Python 3
 - ESP32
+- Librerias usadas:
+ #include <WiFi.h>
+#include <WebServer.h>
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+#include <Adafruit_NeoPixel.h>
+#include <esp_system.h>
+#include <Preferences.h>
 
 ## Descripción
 
