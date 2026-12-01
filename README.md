@@ -47,3 +47,23 @@ Aplicar conocimientos de electrónica, control y programación en un prototipo d
 ## Descripción
 
 GasTrack es un proyecto tecnológico orientado a reducir los riesgos de incendios, explosiones e intoxicaciones ocasionados por fugas de gas en entornos domésticos. A través del uso de microcontroladores (ESP32) y sensores de gas (MQ-2), desarrollamos un sistema automatizado con control de arranque y paro que detecta concentraciones peligrosas, emite alertas visuales y sonoras mediante buzzer, cierra el suministro con una válvula y activa un ventilador de disipación de manera oportuna.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Bibliografía 
+https://uelectronics.com/producto/electrovalvula-2w-1-pulgada/ <br>
+https://uelectronics.com/producto/display-oled-azul-y-blanco-128x64-0-96-i2c-ssd1315/ <br>
+https://uelectronics.com/producto/mq2-detector-de-gas-lp-butano-hidrogeno/ <br>
+https://uelectronics.com/producto/tira-neopixel-ws2812-5050-rgb-led/ <br>
+https://uelectronics.com/producto/4n35-optoacoplador-dip-6/ <br>
