@@ -35,7 +35,7 @@ Aplicar conocimientos de electrónica, control y programación en un prototipo d
 - Python 3
 - ESP32
 - Librerias usadas:
- #include <WiFi.h>
+ #include <WiFi.h>\n
 #include <WebServer.h>
 #include <Wire.h>
 #include <Adafruit_GFX.h>
