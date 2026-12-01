@@ -34,7 +34,7 @@ Aplicar conocimientos de electrónica, control y programación en un prototipo d
 ## Requerimentos
 - Python 3
 - ESP32
-- STM32
+
 ## Descripción
 
-Nosotros somos GasTrack una empresa que se preocupa por los accidentes que genera al no percatarnos de una fuga de gas, atraves del uso de  microcontroladores. 
+GasTrack es un proyecto tecnológico orientado a reducir los riesgos de incendios, explosiones e intoxicaciones ocasionados por fugas de gas en entornos domésticos. A través del uso de microcontroladores (ESP32) y sensores de gas (MQ-2), desarrollamos un sistema automatizado con control de arranque y paro que detecta concentraciones peligrosas, emite alertas visuales y sonoras mediante buzzer, cierra el suministro con una válvula y activa un ventilador de disipación de manera oportuna.
